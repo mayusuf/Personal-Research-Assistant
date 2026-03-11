@@ -46,21 +46,33 @@ The following diagram shows the LangGraph workflow used in this project.
 # Key Features
 
 • Multi-agent research workflow
+
 • LangGraph state-based orchestration
+
 • Parallel interview execution
+
 • Retrieval-augmented research
+
 • Human-in-the-loop analyst validation
+
 • Structured research report generation
+
 • Compatible with OpenAI or other LLM providers
 
 # Technology Stack
 
 Component                                       Technology
+
 Agent orchestration                             LangGraph
+
 LLM framework                                   LangChain
+
 State management                                TypedDict / Pydantic
+
 Messaging                                       LangChain message schema
+
 Tracing                                         LangSmith
+
 Language                                        Python
 
 # Installation
