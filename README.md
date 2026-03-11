@@ -77,10 +77,10 @@ Language                                        Python
 
 # Installation
 
-git clone https://github.com/yourusername/research-assistant.git
-cd research-assistant
+``` git clone https://github.com/yourusername/research-assistant.git
+cd research-assistant ```
 
 Install dependencies
 
-%pip install --quiet -U langgraph langchain_openai langchain_community langchain_core tavily-python wikipedia
+``` %pip install --quiet -U langgraph langchain_openai langchain_community langchain_core tavily-python wikipedia ```
 
